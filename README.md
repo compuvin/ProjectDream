@@ -44,6 +44,14 @@ sudo dreamcatcher-rf lna      # LNA_IN
 
 The 2.03 starts in `LNA_BYPASS` by default. These commands are only for the Dreamcatcher 2.03 RF hardware.
 
+## Applications tested on the Dreamcatcher 2.03
+
+These third-party projects have been tested on ProjectDream and are not bundled with the OS image.
+
+- [OpenWebRX+](https://github.com/luarvique/openwebrx) — Web-based SDR receiver. Analog FM reception worked after tuning the settings; digital voice decoding remains unverified.
+- [TrainTap](https://github.com/trickv/traintap) — Railroad telemetry monitoring with the RTL-SDR. Train signals were successfully detected, but CPU usage was relatively high.
+- [OpenWXSDR](https://github.com/DL2MF/OpenWXSDR) — Weather balloon (radiosonde) tracking. Successful telemetry decoding and SondeHub uploads; scanner tuning is ongoing.
+
 ## Credits and licensing
 
 - The base system comes from the [Armbian community builds](https://github.com/armbian/community) and [Debian](https://www.debian.org/).
